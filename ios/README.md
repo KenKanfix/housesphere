@@ -14,7 +14,7 @@ npm run cap:ios
 
 Set `VITE_API_BASE_URL` to the deployed HTTPS host and `VITE_REVENUECAT_API_KEY` to the `appl_…` SDK key before `npm run cap:ios` — both are baked into the bundle at build time. Switch back to the `goog_…` key before any Android build.
 
-Open `ios/App/App.xcworkspace` in Xcode to run on a simulator or device. `npm run ios:build` produces a release archive.
+Open `ios/App/App.xcodeproj` in Xcode to run on a simulator or device. `npm run ios:build` produces a release archive.
 
 ## RevenueCat
 
